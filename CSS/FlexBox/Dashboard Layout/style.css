@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+.dashboard {
+    display: flex;
+    height: 100%;
+}
+
+.side-bar {
+    width: 200px;
+    
+    /* display: flex; */
+    color: white;
+    padding: 1rem;
+    /* flex-direction: column; */
+    background-color: black;
+}
+.side-bar ul {
+    list-style: none;
+}
+
+.main-dashbord {
+  flex: 1;
+  background-color: aliceblue;
+  padding: 1rem;
+}
+
+.cards {
+    flex-wrap: wrap;
+    display: flex;
+    gap: 24px;
+    padding: 3rem;
+}
+/* Cards main - content  */
+.card {
+    /* flex: grow shrink basis */
+    flex: 1 1 250px;
+    min-height: 145px;
+    border-radius: 8px;
+  background-color: #fff;
+
+  /* Cards text */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.log-out {
+    text-align: end;
+}
